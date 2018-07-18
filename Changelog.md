@@ -1,5 +1,3 @@
-# Changelog
-
 ### Changes in version 2.0
 * Completely re-written in .NET 4.5
 * Added multiple monitor support
