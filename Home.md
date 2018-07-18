@@ -1,1 +1,4 @@
-Welcome to the photocollage wiki!
+Welcome to the Photo Collage Screensaver wiki!
+
+Pages:
+* [Changelog](Changelog)
