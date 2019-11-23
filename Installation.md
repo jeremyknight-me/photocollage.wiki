@@ -7,5 +7,6 @@ In Windows:
 * 64-bit, place the .scr and .dll files in the "C:/Windows/SysWOW64/" directory.
 
 Requirements
-* Version 2.0 and above: .NET Framework 4.5
-* Version 1.5 and below: .NET Framework 4.0
+* Version 3.x: No requirements. Stand alone application.
+* Version 2.x: .NET Framework 4.5
+* Version 1.x and below: .NET Framework 4.0
